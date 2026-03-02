@@ -4,6 +4,14 @@ An end-to-end data science project covering exploratory data analysis, subscript
 
 ---
 
+## Purpose
+
+In e-commerce, most customers arrive knowing what they want but leave without discovering what else they might buy. A recommendation system solves this by surfacing related products at the exact moment a customer is already engaged — increasing the chance they add more items to their cart without any extra marketing spend. Studies consistently show that recommendation systems drive 20–35% of revenue for major platforms like Amazon and Netflix. For a smaller e-commerce store, even a modest improvement in cross-sell rate directly impacts average order value and customer satisfaction.
+
+The subscriber status model serves a connected purpose. A customer who is casually browsing and stumbles upon a set of recommendations they genuinely like is far more likely to sign up for a subscription — because they now see the platform as one that understands their taste. Knowing in advance which customers show signals of becoming subscribers (high previous purchases, positive review history, specific category preferences) lets the business target those users with subscription offers at the right time, rather than broadcasting promotions to everyone. This makes the classifier and the recommendation engine two parts of the same business strategy: recommendations attract and engage, and the subscriber model identifies who to convert.
+
+---
+
 ## Project Structure
 
 ```
