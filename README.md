@@ -1,4 +1,4 @@
-# E-Commerce Sales Analysis & AI Recommendation System
+# E-Commerce Sales Analysis
 
 An end-to-end data science project covering exploratory data analysis, subscription prediction, and a product recommendation system with a live web app.
 
