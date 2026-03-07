@@ -106,7 +106,6 @@ if "selected_product" not in st.session_state:
 # ── Sidebar ─────────────────────────────────────────────────
 with st.sidebar:
     st.markdown("## 🛍️ ShopSmart")
-    st.markdown("*AI-Powered Recommendations*")
     st.divider()
 
     st.markdown('<p class="sidebar-filter">Search Products</p>', unsafe_allow_html=True)
