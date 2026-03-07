@@ -130,7 +130,7 @@ with st.sidebar:
 st.markdown("""
 <div class="hero-banner">
     <div class="hero-title">ShopSmart 🛍️</div>
-    <div class="hero-sub">Browse our catalog and discover AI-powered "You Might Also Like" recommendations.</div>
+    <div class="hero-sub">Browse our catalog and discover other items that you might also like.</div>
 </div>
 """, unsafe_allow_html=True)
 
