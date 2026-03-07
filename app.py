@@ -5,7 +5,7 @@ import os
 
 # ── Page Config ────────────────────────────────────────────
 st.set_page_config(
-    page_title="ShopSmart — AI Recommendations",
+    page_title="Smart Shopping Recommendations",
     page_icon="🛍️",
     layout="wide",
     initial_sidebar_state="expanded"
